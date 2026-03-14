@@ -1,1 +1,3 @@
 this is my first commit
+this second line is written by person 1
+

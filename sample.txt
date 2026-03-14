@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 this is my first commit
 this second line is written by person 1
-
+this second line written by person 2 using feature branch
+=======
+this is my first commit 
+this is my second commit 
+>>>>>>> feature
